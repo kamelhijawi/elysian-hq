@@ -14,11 +14,11 @@
   "last_ok": "2026-12-02 06:34"
  },
  "marketing": {
-  "state": "running",
-  "note": "do/publisher.md",
+  "state": "ok",
+  "note": "publisher 2026-12-02",
   "started": "2026-12-02 07:30",
-  "finished": "2026-12-02 07:03",
-  "last_ok": "2026-12-02 07:03"
+  "finished": "2026-12-02 07:30",
+  "last_ok": "2026-12-02 07:30"
  },
  "moonshelter": {
   "state": "running",
