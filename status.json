@@ -14,9 +14,9 @@
   "last_ok": "2026-12-04 06:33"
  },
  "marketing": {
-  "state": "ok",
-  "note": "publisher 2026-12-02",
-  "started": "2026-12-02 07:30",
+  "state": "running",
+  "note": "do/market-analyst.md",
+  "started": "2026-12-06 08:00",
   "finished": "2026-12-02 07:30",
   "last_ok": "2026-12-02 07:30"
  },
