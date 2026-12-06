@@ -14,11 +14,11 @@
   "last_ok": "2026-12-04 06:33"
  },
  "marketing": {
-  "state": "running",
-  "note": "do/production-director.md",
+  "state": "ok",
+  "note": "production-director 2026-12-06",
   "started": "2026-12-06 09:20",
-  "finished": "2026-12-06 08:41",
-  "last_ok": "2026-12-06 08:41"
+  "finished": "2026-12-06 09:21",
+  "last_ok": "2026-12-06 09:21"
  },
  "moonshelter": {
   "state": "ok",
