@@ -7,10 +7,10 @@
   "last_ok": "2026-12-06 07:07"
  },
  "crm": {
-  "state": "running",
-  "note": "do/hygiene-sweep.md",
+  "state": "failed",
+  "note": "no data: a connector was unreachable (hygiene-sweep 2026-12-07)",
   "started": "2026-12-07 06:30",
-  "finished": "2026-12-04 06:33",
+  "finished": "2026-12-07 06:30",
   "last_ok": "2026-12-04 06:33"
  },
  "marketing": {
