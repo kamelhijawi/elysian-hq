@@ -1,10 +1,10 @@
 {
  "sales": {
-  "state": "running",
-  "note": "do/daily-pulse.md",
+  "state": "ok",
+  "note": "daily-pulse 2026-12-10",
   "started": "2026-12-10 07:01",
-  "finished": "2026-12-09 08:15",
-  "last_ok": "2026-12-09 07:14"
+  "finished": "2026-12-10 07:04",
+  "last_ok": "2026-12-10 07:04"
  },
  "crm": {
   "state": "ok",
