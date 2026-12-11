@@ -11,7 +11,7 @@ cd "$MB" || exit 2
 NOW=$(date +"%Y-%m-%d %H:%M")
 PROMPT="${DRY}You are the Elysian marketing publisher's posting hand. Today is $NOW Dubai. Kamel pressed Approve on the Moon Shelter board for $PID, which is his explicit yes for this one post. Read do/post-linkedin.md and follow it exactly for live/posts/$PID.md. Use only the Claude in Chrome tools and Read. Your final output must be exactly one line: POSTED <url>, DRY OK, or FAILED <reason>."
 TOOLS="Read,mcp__claude-in-chrome__tabs_context_mcp,mcp__claude-in-chrome__tabs_create_mcp,mcp__claude-in-chrome__tabs_close_mcp,mcp__claude-in-chrome__navigate,mcp__claude-in-chrome__find,mcp__claude-in-chrome__computer,mcp__claude-in-chrome__read_page,mcp__claude-in-chrome__get_page_text,mcp__claude-in-chrome__javascript_tool,mcp__claude-in-chrome__file_upload,mcp__claude-in-chrome__browser_batch"
-OUT=$(claude -p --chrome "$PROMPT" --output-format text --allowedTools "$TOOLS" < /dev/null 2>&1)
+OUT=$(claude -p --chrome "$PROMPT" --output-format text --allowedTools "$TOOLS" --disallowedTools "mcp__claude_ai_Gmail__send_message" < /dev/null 2>&1)
 RC=$?
 LAST=$(printf '%s\n' "$OUT" | grep -E '^(POSTED |DRY OK|FAILED )' | tail -1)
 [ -z "$LAST" ] && LAST="FAILED no result line (exit $RC): $(printf '%s' "$OUT" | tail -c 300 | tr '\n' ' ')"
