@@ -14,9 +14,9 @@
   "last_ok": "2026-12-11 06:35"
  },
  "marketing": {
-  "state": "failed",
-  "note": "Claude login expired on this Mac: run claude auth login (production-director 2026-12-13)",
-  "started": "2026-12-13 09:20",
+  "state": "running",
+  "note": "do/publisher.md",
+  "started": "2026-12-13 10:00",
   "finished": "2026-12-13 09:20",
   "last_ok": "2026-12-09 07:31"
  },
