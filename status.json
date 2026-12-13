@@ -14,10 +14,10 @@
   "last_ok": "2026-12-11 06:35"
  },
  "marketing": {
-  "state": "running",
-  "note": "do/creative-director.md",
+  "state": "failed",
+  "note": "Claude login expired on this Mac: run claude auth login (creative-director 2026-12-13)",
   "started": "2026-12-13 08:40",
-  "finished": "2026-12-13 08:00",
+  "finished": "2026-12-13 08:40",
   "last_ok": "2026-12-09 07:31"
  },
  "moonshelter": {
