@@ -1,9 +1,9 @@
 {
  "sales": {
-  "state": "running",
-  "note": "do/daily-pulse.md",
+  "state": "failed",
+  "note": "Claude login expired on this Mac: run claude auth login (daily-pulse 2026-12-14)",
   "started": "2026-12-14 07:00",
-  "finished": "2026-12-13 07:05",
+  "finished": "2026-12-14 07:00",
   "last_ok": "2026-12-12 08:15"
  },
  "crm": {
