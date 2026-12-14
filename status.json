@@ -21,10 +21,10 @@
   "last_ok": "2026-12-09 07:31"
  },
  "moonshelter": {
-  "state": "running",
-  "note": "do/digest.md",
+  "state": "failed",
+  "note": "Claude login expired on this Mac: run claude auth login (digest 2026-12-14)",
   "started": "2026-12-14 07:30",
-  "finished": "2026-12-13 09:30",
+  "finished": "2026-12-14 07:30",
   "last_ok": "2026-12-11 07:32"
  },
  "crm-report": {
