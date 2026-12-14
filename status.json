@@ -1,8 +1,8 @@
 {
  "sales": {
-  "state": "failed",
-  "note": "Claude login expired on this Mac: run claude auth login (weekly-meeting 2026-12-14)",
-  "started": "2026-12-14 07:20",
+  "state": "running",
+  "note": "do/agent-nudge.md",
+  "started": "2026-12-14 08:15",
   "finished": "2026-12-14 07:20",
   "last_ok": "2026-12-12 08:15"
  },
