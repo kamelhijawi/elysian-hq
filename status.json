@@ -7,9 +7,9 @@
   "last_ok": "2026-12-14 08:15"
  },
  "crm": {
-  "state": "failed",
-  "note": "Claude login expired on this Mac: run claude auth login (hygiene-sweep 2026-12-14)",
-  "started": "2026-12-14 06:30",
+  "state": "running",
+  "note": "do/hygiene-sweep.md",
+  "started": "2026-12-15 06:30",
   "finished": "2026-12-14 06:30",
   "last_ok": "2026-12-11 06:35"
  },
