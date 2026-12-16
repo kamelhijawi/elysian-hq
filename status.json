@@ -14,9 +14,9 @@
   "last_ok": "2026-12-16 06:35"
  },
  "marketing": {
-  "state": "ok",
-  "note": "production-director 2026-12-16",
-  "started": "2026-12-16 07:00",
+  "state": "running",
+  "note": "do/publisher.md",
+  "started": "2026-12-16 07:30",
   "finished": "2026-12-16 07:02",
   "last_ok": "2026-12-16 07:02"
  },
