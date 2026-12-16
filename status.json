@@ -21,11 +21,11 @@
   "last_ok": "2026-12-16 07:31"
  },
  "moonshelter": {
-  "state": "running",
-  "note": "do/digest.md",
+  "state": "ok",
+  "note": "digest 2026-12-16",
   "started": "2026-12-16 07:30",
-  "finished": "2026-12-15 07:34",
-  "last_ok": "2026-12-15 07:34"
+  "finished": "2026-12-16 07:33",
+  "last_ok": "2026-12-16 07:33"
  },
  "crm-report": {
   "state": "ok",
