@@ -7,11 +7,11 @@
   "last_ok": "2026-12-17 07:15"
  },
  "crm": {
-  "state": "running",
-  "note": "do/hygiene-sweep.md",
+  "state": "ok",
+  "note": "hygiene-sweep 2026-12-18",
   "started": "2026-12-18 06:30",
-  "finished": "2026-12-17 06:35",
-  "last_ok": "2026-12-17 06:35"
+  "finished": "2026-12-18 06:37",
+  "last_ok": "2026-12-18 06:37"
  },
  "marketing": {
   "state": "ok",
