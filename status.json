@@ -21,9 +21,9 @@
   "last_ok": "2026-12-21 06:48"
  },
  "moonshelter": {
-  "state": "ok",
-  "note": "digest 2026-12-20",
-  "started": "2026-12-20 09:31",
+  "state": "running",
+  "note": "do/digest.md",
+  "started": "2026-12-21 07:31",
   "finished": "2026-12-20 09:35",
   "last_ok": "2026-12-20 09:35"
  },
