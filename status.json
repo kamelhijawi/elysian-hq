@@ -14,11 +14,11 @@
   "last_ok": "2026-12-24 06:34"
  },
  "marketing": {
-  "state": "running",
-  "note": "do/market-analyst.md",
+  "state": "ok",
+  "note": "market-analyst 2026-12-27",
   "started": "2026-12-27 08:00",
-  "finished": "2026-12-23 07:31",
-  "last_ok": "2026-12-23 07:31"
+  "finished": "2026-12-27 08:03",
+  "last_ok": "2026-12-27 08:03"
  },
  "moonshelter": {
   "state": "ok",
