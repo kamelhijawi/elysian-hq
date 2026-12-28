@@ -14,9 +14,9 @@
   "last_ok": "2026-12-28 06:36"
  },
  "marketing": {
-  "state": "ok",
-  "note": "publisher 2026-12-27",
-  "started": "2026-12-27 10:00",
+  "state": "running",
+  "note": "do/reporter.md",
+  "started": "2026-12-28 06:45",
   "finished": "2026-12-27 10:01",
   "last_ok": "2026-12-27 10:01"
  },
