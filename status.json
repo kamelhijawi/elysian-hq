@@ -21,10 +21,10 @@
   "last_ok": "2026-12-28 06:47"
  },
  "moonshelter": {
-  "state": "running",
-  "note": "do/digest.md",
+  "state": "failed",
+  "note": "no data: a connector was unreachable (digest 2026-12-28)",
   "started": "2026-12-28 07:31",
-  "finished": "2026-12-27 09:31",
+  "finished": "2026-12-28 07:33",
   "last_ok": "2026-12-27 09:31"
  },
  "crm-report": {
