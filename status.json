@@ -21,9 +21,9 @@
   "last_ok": "2026-12-28 06:47"
  },
  "moonshelter": {
-  "state": "failed",
-  "note": "no data: a connector was unreachable (digest 2026-12-28)",
-  "started": "2026-12-28 07:31",
+  "state": "running",
+  "note": "do/digest.md",
+  "started": "2026-12-29 07:30",
   "finished": "2026-12-28 07:33",
   "last_ok": "2026-12-27 09:31"
  },
