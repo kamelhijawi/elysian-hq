@@ -1,10 +1,10 @@
 {
  "sales": {
-  "state": "running",
-  "note": "do/agent-nudge.md",
+  "state": "ok",
+  "note": "agent-nudge 2027-01-01",
   "started": "2027-01-01 08:15",
-  "finished": "2027-01-01 07:13",
-  "last_ok": "2027-01-01 07:13"
+  "finished": "2027-01-01 08:15",
+  "last_ok": "2027-01-01 08:15"
  },
  "crm": {
   "state": "ok",
